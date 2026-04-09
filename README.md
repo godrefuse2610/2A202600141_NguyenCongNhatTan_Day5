@@ -276,3 +276,4 @@ hỏi triệu chứng cơ bản và gợi ý chuyên khoa phù hợp.
 ---
 
 *Ngày 5 — VinUni A20 — AI Thực Chiến · 2026*
+LINK REPO CỦA NHÓM 15: https://github.com/Nekoishere/Group15-E402
